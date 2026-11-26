@@ -75,3 +75,61 @@ Noch keine belastbare Funktions- oder Lizenzprüfung; Dwarf2DataUtility README l
 6. Je Kandidat Ergebnisstatus, Commit, Lizenz, Testdatum, Testumgebung, Messwerte, Fehler, Entscheidung (reuse/adapt/reference/reject) nachtragen.
 
 Bestehende Detailplanung: [DwarfAlp-Evaluierung](DwarfAlp-Evaluierung.md). Kein Auftrag, keine Installation, keine verbindliche Architekturentscheidung durch diesen Index.
+
+## Recherchewelle 2 – 2026-11-26
+Suchbegriffe: dwarf seestar, dwarf siril, dwarflab in:readme protobuf, dwarf smart telescope in:readme FITS, seestar dwarf stacking. Folgende 18 neue Repositorys anhand der Original-READMEs eingeordnet. Lizenztexte und Commit-Pins weiterhin offen.
+
+| Repository | Funktion / Einschränkung | Priorität |
+|---|---|---|
+| [bscholer/astrolab](https://github.com/bscholer/astrolab) | Self-hosted Komplettlösung, Planung, Steuerung via Relay, Transfer, Stacking, Browserbearbeitung | A |
+| [methenol/Astrocontroller](https://github.com/methenol/Astrocontroller) | MCP, deterministische Werkzeuge, KI-Planung, Web-UI; experimentell | A |
+| [stevejcl/dwarf_python_api](https://github.com/stevejcl/dwarf_python_api) | V3 Python API, MIT laut README, BLE, Protobuf, Sessions, Siril live | A |
+| [stevejcl/dwarf_test_apiV3](https://github.com/stevejcl/dwarf_test_apiV3) | MIT laut README, Test-CLI und Beispiele zur Python API; keine unabhängige Implementierung | A |
+| [cgobat/indi-smartscopes](https://github.com/cgobat/indi-smartscopes) | pyINDI, Smart-Teleskope; Modellabdeckung offen | B |
+| [gordtulloch/astrofiler-gui](https://github.com/gordtulloch/astrofiler-gui) | Python/PySide6, FITS-Katalog, Metadaten, Smart-Teleskop-Import | A |
+| [peterbuitho/astrofiler-rs](https://github.com/peterbuitho/astrofiler-rs) | Rust, FITS/XISF, CLI, NAS, Smart-Teleskop-Import | A |
+| [naztronaut/siril-scripts](https://github.com/naztronaut/siril-scripts) | Smart-Teleskop-Preprocessing, Drizzle, SPCC, Batch, Kalibrierung | A |
+| [astroxyz646/dwarf2siril](https://github.com/astroxyz646/dwarf2siril) | Multi-Night, FITS-Metadaten, Windows-Build; ARM64 offen | A |
+| [Dawson69/Dwarf2Siril](https://github.com/Dawson69/Dwarf2Siril) | Ordnerstruktur für Siril; verschiebt Dateien | B |
+| [spec-chum/dwarf-siril-script](https://github.com/spec-chum/dwarf-siril-script) | Multi-Night, CFA-Drizzle, temperaturabhängige Darks, Mini | A |
+| [mindthump/dwarf-mini-fits](https://github.com/mindthump/dwarf-mini-fits) | Dateiorganisation und Kalibrierungsvalidierung | B |
+| [SJB-gif/dwarf-mini-planetary-siril](https://github.com/SJB-gif/dwarf-mini-planetary-siril) | Mond/Planeten/Sonnen-FITS, featurebasierte Registrierung | B |
+| [yvinu/dwarf-fits-header-updater](https://github.com/yvinu/dwarf-fits-header-updater) | FITS-Header-Normalisierung für Mini, fehlende Temperatur nicht erfinden | A |
+| [rderry/Smart-Telescope-Sort](https://github.com/rderry/Smart-Telescope-Sort) | Geräteübergreifende Dateisortierung | B |
+| [kim-kyum/dwarf-nina-plugin](https://github.com/kim-kyum/dwarf-nina-plugin) | Experimentell, Kamera/FITS in Testphase, Fokus/GoTo geplant | B |
+| [dkorunic/astro-recommender](https://github.com/dkorunic/astro-recommender) | Go, MIT laut README, minutengenaues Zielranking mit Wetter und Horizont | A |
+| [MZqk/smart-telescope-compare](https://github.com/MZqk/smart-telescope-compare) | Strukturierte Gerätedaten; Herstellerangaben separat verifizieren | B |
+
+### Zwei zusätzliche verlinkte Komponenten (README indirekt belegt)
+- [bscholer/dwarf-relay](https://github.com/bscholer/dwarf-relay): Kommunikationsdienst von Astrolab; eigene Prüfung offen.
+- [peterbuitho/astrofiler-web](https://github.com/peterbuitho/astrofiler-web): NAS-Webkatalog; eigene Prüfung offen.
+
+### Weitere Suchtreffer ohne Funktionsprüfung
+- [nebulis-app/nebulis](https://github.com/nebulis-app/nebulis)
+- [nicolasnkGH/stargazer](https://github.com/nicolasnkGH/stargazer)
+- [mjm1138/m110](https://github.com/mjm1138/m110)
+- [pietini69/photonforge](https://github.com/pietini69/photonforge)
+- [joergs-git/AstroSharper](https://github.com/joergs-git/AstroSharper)
+- [mjschoenmaker/AstroPhotoTraverser](https://github.com/mjschoenmaker/AstroPhotoTraverser)
+- [ManliestBen/umbra-noctis](https://github.com/ManliestBen/umbra-noctis)
+- [hammadsamir/exoplanet-transit-photometry](https://github.com/hammadsamir/exoplanet-transit-photometry)
+- [GMcDermottAstro/Astro-File-Organizer](https://github.com/GMcDermottAstro/Astro-File-Organizer)
+- [marcosjesusm71/DeepSkySuite](https://github.com/marcosjesusm71/DeepSkySuite)
+- [Marhey/astrophotography-journal](https://github.com/Marhey/astrophotography-journal)
+
+### Aktualisierte strategische Top 10 (Vorschlag)
+1. Astrolab (Gesamtreferenz)
+2. DWARF Python API V3 (Python-Adapter)
+3. DWARFLAB SDK (TypeScript-Adapter)
+4. Astrocontroller (KI/MCP)
+5. DwarfAlp (Alpaca)
+6. AstroFiler (NAS/Katalog)
+7. Dwarfium Scope Archive (Archiv)
+8. Astro Dwarf Session (Automatisierung)
+9. Naztronomy (Siril)
+10. AstroCheck (Qualität)
+
+### Erweiterte Architekturhypothese
+AstroManager bleibt führend für Daten und UI. Vergleich der Geräteadapter Python V3, SDK, DwarfAlp, Relay und Webserver. Astrolab als End-to-End-Referenz, AstroFiler für Archiv und Naztronomy für geräteübergreifende Verarbeitung. Optionales MCP-Gateway für AI Hub: zunächst ausschließlich lesende Werkzeuge, später separat freigegebene deterministische Steuerungsaktionen mit Schema-Validierung, exklusivem Geräte-Lock, Zeitlimits, Abbruch, Audit und manueller Übersteuerung. Keine unmittelbare LLM-Motorsteuerung. Keine Freigabe unbeaufsichtigter Hardwareaktionen. Bestehende Daten und Schnittstellen schützen. Vergleichstests und Lizenzprüfung vor Auswahl; keine Installation oder Auftragsanlage.
+
+Gesamtbestand: 74 eindeutige Repository-Referenzen (48 funktional eingeordnet, 26 weitere/indirekte Kandidaten). Keine technische Abnahme.
